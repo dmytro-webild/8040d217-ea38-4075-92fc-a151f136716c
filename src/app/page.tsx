@@ -101,11 +101,11 @@ export default function LandingPage() {
             textboxLayout="split"
             useInvertedBackground={false}
             testimonials={[
-              { id: "1", name: "John Phiri", role: "Farmer", company: "Local Community", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/portrait-beautiful-afro-american-woman_23-2148332136.jpg" },
-              { id: "2", name: "Mary Banda", role: "Teacher", company: "Livingstone School", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/portrait-beautiful-afro-american-woman_23-2148332136.jpg" },
-              { id: "3", name: "David Zulu", role: "Activist", company: "Green Future", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/portrait-beautiful-afro-american-woman_23-2148332136.jpg" },
-              { id: "4", name: "Grace Mwale", role: "Business Owner", company: "Market Local", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/portrait-beautiful-afro-american-woman_23-2148332136.jpg" },
-              { id: "5", name: "Peter Tembo", role: "Coordinator", company: "City Council", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/portrait-beautiful-afro-american-woman_23-2148332136.jpg" },
+              { id: "1", name: "John Phiri", role: "Farmer", company: "Local Community", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/portrait-beautiful-afro-american-woman_23-2148332136.jpg?_wi=1" },
+              { id: "2", name: "Mary Banda", role: "Teacher", company: "Livingstone School", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/portrait-beautiful-afro-american-woman_23-2148332136.jpg?_wi=2" },
+              { id: "3", name: "David Zulu", role: "Activist", company: "Green Future", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/portrait-beautiful-afro-american-woman_23-2148332136.jpg?_wi=3" },
+              { id: "4", name: "Grace Mwale", role: "Business Owner", company: "Market Local", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/portrait-beautiful-afro-american-woman_23-2148332136.jpg?_wi=4" },
+              { id: "5", name: "Peter Tembo", role: "Coordinator", company: "City Council", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/portrait-beautiful-afro-american-woman_23-2148332136.jpg?_wi=5" },
             ]}
             kpiItems={[
               { value: "95%", label: "Satisfaction Rate" },
