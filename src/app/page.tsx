@@ -178,7 +178,7 @@ export default function LandingPage() {
           role: "Farmer",
           company: "Local Community",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/portrait-beautiful-afro-american-woman_23-2148332136.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/portrait-beautiful-afro-american-woman_23-2148332136.jpg?_wi=1",
         },
         {
           id: "2",
@@ -186,7 +186,7 @@ export default function LandingPage() {
           role: "Teacher",
           company: "Livingstone School",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/portrait-beautiful-afro-american-woman_23-2148332136.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/portrait-beautiful-afro-american-woman_23-2148332136.jpg?_wi=2",
         },
         {
           id: "3",
@@ -194,7 +194,7 @@ export default function LandingPage() {
           role: "Activist",
           company: "Green Future",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/portrait-beautiful-afro-american-woman_23-2148332136.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/portrait-beautiful-afro-american-woman_23-2148332136.jpg?_wi=3",
         },
         {
           id: "4",
@@ -202,7 +202,7 @@ export default function LandingPage() {
           role: "Business Owner",
           company: "Market Local",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/portrait-beautiful-afro-american-woman_23-2148332136.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/portrait-beautiful-afro-american-woman_23-2148332136.jpg?_wi=4",
         },
         {
           id: "5",
@@ -210,7 +210,7 @@ export default function LandingPage() {
           role: "Coordinator",
           company: "City Council",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/portrait-beautiful-afro-american-woman_23-2148332136.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/portrait-beautiful-afro-american-woman_23-2148332136.jpg?_wi=5",
         },
       ]}
       kpiItems={[
